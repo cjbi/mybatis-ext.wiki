@@ -70,7 +70,8 @@ limit 20,10
 ```java
 User user = new User();
 user.setUsername("张三223223333");
-userMapper.createCriteria().andEqualTo(User::getId, 1).andEqualTo(User::getUsername, "张三");
+userMapper.createCriteria()
+     .andEqualTo(User::getId, 1).andEqualTo(User::getUsername, "张三").update(user);
 ```
 SQL语句:
 ```sql
