@@ -1,4 +1,4 @@
-Example类主要参考了MyBatis Generator的查询习惯，下面以例子的形式来讲解如何使用
+Example类主要参考了MyBatis Generator的Example使用习惯，下面以例子的形式来讲解如何使用
 
 简单的条件查询:
 ```java
