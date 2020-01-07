@@ -43,7 +43,6 @@ public class User {
 继承BaseMapper接口
 ```
 public interface UserMapper extends BaseMapper<User> {
-  // BaseMapper<User>第一个泛型为实体类，第二个为关联主键
 }
 ```
 在Java中使用
