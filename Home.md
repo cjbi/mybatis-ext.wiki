@@ -13,7 +13,7 @@ MyBatis-Ext是MyBatis的增强扩展，简化了MyBatis对单表增删改查的�
 <dependency>
         <groupId>tech.wetech.mybatis</groupId>
         <artifactId>mybatis-ext-core</artifactId>
-      <!--  以下url获取最新的正式版本:
+      <!--  使用最新的正式版本:
         https://repo1.maven.org/maven2/tech/wetech/mybatis/
          -->
        <version>LATEST_VERSION</version>
